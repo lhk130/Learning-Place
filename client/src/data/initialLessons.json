@@ -1,0 +1,629 @@
+{
+  "units": [
+    {
+      "id": "unit-1-greetings",
+      "number": 1,
+      "title": "အခြေခံနှုတ်ခွန်းဆက်စကားများ",
+      "englishTitle": "Basic Greetings & Introductions",
+      "description": "နေ့စဉ်နှုတ်ခွန်းဆက်ခြင်းနှင့် မိတ်ဆက်စကားပြောဆိုခြင်း အခြေခံများ",
+      "color": "from-emerald-500 to-green-600",
+      "badge": "👋",
+      "lessons": [
+        {
+          "id": "lesson-1-1",
+          "unitId": "unit-1-greetings",
+          "title": "မင်္ဂလာပါ (Greetings)",
+          "description": "Hello, Good morning, How are you စကားလုံးများ လေ့လာမည်",
+          "xpReward": 25,
+          "questions": [
+            {
+              "id": "q1-1",
+              "type": "multiple_choice",
+              "prompt": "အောက်ပါစာသားကို မြန်မာလို ဘာသာပြန်ပါ",
+              "englishText": "Hello",
+              "burmeseText": "မင်္ဂလာပါ",
+              "audioText": "Hello",
+              "phonetic": "မင်-ဂလာ-ပါ (Mingalarbar)",
+              "options": [
+                { "id": "opt-1", "text": "မင်္ဂလာပါ", "isCorrect": true },
+                { "id": "opt-2", "text": "ကျေးဇူးတင်ပါတယ်", "isCorrect": false },
+                { "id": "opt-3", "text": "တာ့တာ", "isCorrect": false },
+                { "id": "opt-4", "text": "ခွင့်လွှတ်ပါ", "isCorrect": false }
+              ],
+              "explanation": "'Hello' သည် ယဉ်ကျေးသော နှုတ်ခွန်းဆက်စကား 'မင်္ဂလာပါ' ဖြစ်ပါသည်။"
+            },
+            {
+              "id": "q1-2",
+              "type": "audio_vocab",
+              "prompt": "အသံကိုနားထောင်ပြီး မှန်ကန်သော အဓိပ္ပာယ်ကို ရွေးချယ်ပါ",
+              "englishText": "Good morning",
+              "burmeseText": "မင်္ဂလာနံနက်ခင်းပါ",
+              "audioText": "Good morning",
+              "phonetic": "ဂွတ်-မော-နင်း (Good morning)",
+              "options": [
+                { "id": "opt-1", "text": "မင်္ဂလာညနေခင်းပါ", "isCorrect": false },
+                { "id": "opt-2", "text": "မင်္ဂလာနံနက်ခင်းပါ", "isCorrect": true },
+                { "id": "opt-3", "text": "ကောင်းသောညပါ", "isCorrect": false },
+                { "id": "opt-4", "text": "နေကောင်းလား", "isCorrect": false }
+              ],
+              "explanation": "'Good morning' ကို မနက်ခင်း နှုတ်ဆက်ရာတွင် သုံးပါသည်။"
+            },
+            {
+              "id": "q1-3",
+              "type": "word_bank",
+              "prompt": "စာကြောင်းကို အစီအစဉ်တကျ စီပေးပါ",
+              "targetLanguage": "burmese",
+              "englishText": "How are you?",
+              "burmeseText": "သင် နေကောင်း လား",
+              "correctOrder": ["သင်", "နေကောင်း", "လား"],
+              "words": ["နေကောင်း", "ကျေးဇူး", "လား", "သင်", "မင်္ဂလာ"],
+              "explanation": "'How are you?' ၏ မှန်ကန်သော မြန်မာဝါကျမှာ 'သင် နေကောင်း လား' ဖြစ်ပါသည်။"
+            },
+            {
+              "id": "q1-4",
+              "type": "multiple_choice",
+              "prompt": "မြန်မာစကားလုံး 'ကောင်းသောညပါ' ကို အင်္ဂလိပ်လို ရွေးပါ",
+              "burmeseText": "ကောင်းသောညပါ",
+              "audioText": "Good night",
+              "phonetic": "ဂွတ်-နိုက်တ် (Good night)",
+              "options": [
+                { "id": "opt-1", "text": "Good afternoon", "isCorrect": false },
+                { "id": "opt-2", "text": "Good night", "isCorrect": true },
+                { "id": "opt-3", "text": "Good morning", "isCorrect": false },
+                { "id": "opt-4", "text": "Goodbye", "isCorrect": false }
+              ],
+              "explanation": "'ကောင်းသောညပါ' = 'Good night'"
+            }
+          ]
+        },
+        {
+          "id": "lesson-1-2",
+          "unitId": "unit-1-greetings",
+          "title": "ကျွန်တော်နှင့် နာမည်များ (Pronouns & Names)",
+          "description": "မိမိကိုယ်ကို မိတ်ဆက်ခြင်းနှင့် အမည်ပြောကြားခြင်း",
+          "xpReward": 30,
+          "questions": [
+            {
+              "id": "q2-1",
+              "type": "word_bank",
+              "prompt": "အင်္ဂလိပ်လို စာကြောင်းစီပါ: 'ကျွန်တော့် နာမည် သန့်ဇင် ပါ'",
+              "targetLanguage": "english",
+              "burmeseText": "ကျွန်တော့် နာမည် သန့်ဇင် ပါ",
+              "correctOrder": ["My", "name", "is", "Thant Zin"],
+              "words": ["is", "name", "My", "am", "Thant Zin", "Your"],
+              "explanation": "'My name is Thant Zin' = ကျွန်တော့် နာမည် သန့်ဇင် ဖြစ်ပါတယ်။"
+            },
+            {
+              "id": "q2-2",
+              "type": "multiple_choice",
+              "prompt": "'Nice to meet you' ၏ မြန်မာလို အဓိပ္ပာယ်မှာ အဘယ်နည်း?",
+              "englishText": "Nice to meet you",
+              "audioText": "Nice to meet you",
+              "phonetic": "နိုက်စ်-တူ-မီးတ်-ယူ",
+              "options": [
+                { "id": "opt-1", "text": "တွေ့ရတာ ဝမ်းသာပါတယ်", "isCorrect": true },
+                { "id": "opt-2", "text": "ခွင့်ပြုပါဦး", "isCorrect": false },
+                { "id": "opt-3", "text": "နောက်မှတွေ့မယ်", "isCorrect": false },
+                { "id": "opt-4", "text": "အကူအညီလိုပါသလား", "isCorrect": false }
+              ],
+              "explanation": "'Nice to meet you' = တွေ့ဆုံရတာ ဝမ်းသာပါကြောင်း ဖော်ပြခြင်း။"
+            },
+            {
+              "id": "q2-3",
+              "type": "audio_vocab",
+              "prompt": "အသံကိုနားထောင်ပြီး သင့်တော်သောစာလုံး ရွေးပါ",
+              "englishText": "I am a student",
+              "burmeseText": "ကျွန်တော် ကျောင်းသား တစ်ယောက်ပါ",
+              "audioText": "I am a student",
+              "phonetic": "အိုင်-အမ်-အ-စတူးဒင့်",
+              "options": [
+                { "id": "opt-1", "text": "ကျွန်တော် ဆရာတစ်ယောက်ပါ", "isCorrect": false },
+                { "id": "opt-2", "text": "ကျွန်တော် ကျောင်းသား တစ်ယောက်ပါ", "isCorrect": true },
+                { "id": "opt-3", "text": "သူက ကျောင်းသားပါ", "isCorrect": false },
+                { "id": "opt-4", "text": "ကျွန်တော် အလုပ်လုပ်သည်", "isCorrect": false }
+              ],
+              "explanation": "'student' = ကျောင်းသား/ကျောင်းသူ"
+            },
+            {
+              "id": "q2-4",
+              "type": "word_bank",
+              "prompt": "စာကြောင်းကို မြန်မာလို စီပါ: 'I am fine'",
+              "targetLanguage": "burmese",
+              "englishText": "I am fine",
+              "burmeseText": "ကျွန်တော် နေကောင်း ပါတယ်",
+              "correctOrder": ["ကျွန်တော်", "နေကောင်း", "ပါတယ်"],
+              "words": ["နေကောင်း", "သွားမယ်", "ကျွန်တော်", "မင်္ဂလာ", "ပါတယ်"],
+              "explanation": "'I am fine' = 'ကျွန်တော် နေကောင်း ပါတယ်'"
+            }
+          ]
+        },
+        {
+          "id": "lesson-1-3",
+          "unitId": "unit-1-greetings",
+          "title": "ကျေးဇူးတင်စကားနှင့် နှုတ်ဆက်ခြင်း (Polite Expressions)",
+          "description": "Thank you, Please, Excuse me နှင့် ယဉ်ကျေးသော အသုံးအနှုန်းများ",
+          "xpReward": 35,
+          "questions": [
+            {
+              "id": "q3-1",
+              "type": "multiple_choice",
+              "prompt": "'Thank you very much' ကို ဘာသာပြန်ပါ",
+              "englishText": "Thank you very much",
+              "audioText": "Thank you very much",
+              "phonetic": "သန့်-ယူ-ဗယ်ရီ-မတ်ခ်ျ",
+              "options": [
+                { "id": "opt-1", "text": "အများကြီး ကျေးဇူးတင်ပါတယ်", "isCorrect": true },
+                { "id": "opt-2", "text": "ခွင့်လွှတ်ပေးပါ", "isCorrect": false },
+                { "id": "opt-3", "text": "ကိစ္စမရှိပါဘူး", "isCorrect": false },
+                { "id": "opt-4", "text": "မင်္ဂလာပါ", "isCorrect": false }
+              ],
+              "explanation": "'Thank you very much' = အများကြီး ကျေးဇူးတင်ပါတယ်။"
+            },
+            {
+              "id": "q3-2",
+              "type": "word_bank",
+              "prompt": "အင်္ဂလိပ်လို စီပါ: 'You are welcome' (ရပါတယ် / ကိစ္စမရှိပါ)",
+              "targetLanguage": "english",
+              "burmeseText": "ရပါတယ် (ကိစ္စမရှိပါ)",
+              "correctOrder": ["You", "are", "welcome"],
+              "words": ["welcome", "You", "Thank", "are", "very"],
+              "explanation": "'You are welcome' ကို ကျေးဇူးတင်စကား ပြန်လည်တုံ့ပြန်ရာတွင် သုံးပါသည်။"
+            },
+            {
+              "id": "q3-3",
+              "type": "multiple_choice",
+              "prompt": "'Excuse me' ကို မည်သည့်အခါတွင် သုံးသနည်း?",
+              "englishText": "Excuse me",
+              "audioText": "Excuse me",
+              "phonetic": "အစ်ခ်စ်ကျူးစ်-မီး",
+              "options": [
+                { "id": "opt-1", "text": "ခွင့်လွှတ်ပါ / အားနာပေမယ့် တစ်ခုလောက် မေးပါရစေ", "isCorrect": true },
+                { "id": "opt-2", "text": "တာ့တာ နှုတ်ဆက်ပါသည်", "isCorrect": false },
+                { "id": "opt-3", "text": "ကောင်းသောမနက်ခင်းပါ", "isCorrect": false },
+                { "id": "opt-4", "text": "စားပြီးပြီလား", "isCorrect": false }
+              ],
+              "explanation": "'Excuse me' = တစ်စုံတစ်ဦး၏ အာရုံစိုက်မှု ရယူရန် သို့မဟုတ် ယဉ်ကျေးစွာ ခွင့်တောင်းရန် သုံးသည်။"
+            },
+            {
+              "id": "q3-4",
+              "type": "word_bank",
+              "prompt": "အင်္ဂလိပ်လို စီပါ: 'See you tomorrow' (မနက်ဖြန် တွေ့မယ်)",
+              "targetLanguage": "english",
+              "burmeseText": "မနက်ဖြန် တွေ့မယ်",
+              "correctOrder": ["See", "you", "tomorrow"],
+              "words": ["tomorrow", "See", "yesterday", "you", "later"],
+              "explanation": "'See you tomorrow' = မနက်ဖြန်မှ ပြန်တွေ့ကြမယ်။"
+            }
+          ]
+        },
+        {
+          "id": "lesson-1-4",
+          "unitId": "unit-1-greetings",
+          "title": "Unit 1 အောင်လက်မှတ် စာမေးပွဲ (Checkpoint Quiz)",
+          "description": "အခန်း (၁) တစ်ခုလုံး၏ အနှစ်ချုပ်စစ်ဆေးမှု",
+          "xpReward": 50,
+          "isCheckpoint": true,
+          "questions": [
+            {
+              "id": "qc1-1",
+              "type": "multiple_choice",
+              "prompt": "'Goodbye' ၏ အဓိပ္ပာယ်မှာ?",
+              "englishText": "Goodbye",
+              "audioText": "Goodbye",
+              "phonetic": "ဂွတ်ဒ်-ဘိုင်",
+              "options": [
+                { "id": "opt-1", "text": "သွားပါဦးမယ် / တာ့တာ", "isCorrect": true },
+                { "id": "opt-2", "text": "မင်္ဂလာပါ", "isCorrect": false },
+                { "id": "opt-3", "text": "စားပြီးပြီ", "isCorrect": false },
+                { "id": "opt-4", "text": "ဟုတ်ကဲ့", "isCorrect": false }
+              ],
+              "explanation": "'Goodbye' = သွားပါဦးမယ်။"
+            },
+            {
+              "id": "qc1-2",
+              "type": "word_bank",
+              "prompt": "စီပေးပါ: 'Nice to meet you all'",
+              "targetLanguage": "burmese",
+              "englishText": "Nice to meet you all",
+              "burmeseText": "အားလုံးကို တွေ့ရတာ ဝမ်းသာပါတယ်",
+              "correctOrder": ["အားလုံးကို", "တွေ့ရတာ", "ဝမ်းသာပါတယ်"],
+              "words": ["ဝမ်းသာပါတယ်", "သွားမယ်", "တွေ့ရတာ", "ကျေးဇူး", "အားလုံးကို"],
+              "explanation": "'Nice to meet you all' = အားလုံးကို တွေ့ရတာ ဝမ်းသာပါတယ်။"
+            },
+            {
+              "id": "qc1-3",
+              "type": "audio_vocab",
+              "prompt": "အသံကိုနားထောင်ပြီး မှန်ကန်သော အင်္ဂလိပ်စာလုံး ရွေးပါ",
+              "englishText": "Please help me",
+              "burmeseText": "ကျေးဇူးပြု၍ ကျွန်တော့်ကို ကူညီပါ",
+              "audioText": "Please help me",
+              "phonetic": "ပလိစ်စ်-ဟဲလ်ပ်-မီး",
+              "options": [
+                { "id": "opt-1", "text": "Please help me", "isCorrect": true },
+                { "id": "opt-2", "text": "Please let me go", "isCorrect": false },
+                { "id": "opt-3", "text": "Thank you for help", "isCorrect": false },
+                { "id": "opt-4", "text": "I can help you", "isCorrect": false }
+              ],
+              "explanation": "'Please help me' = ကျေးဇူးပြု၍ ကူညီပါ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-2-dailylife",
+      "number": 2,
+      "title": "နေ့စဉ်သုံးစကားပြောနှင့် မိသားစု",
+      "englishTitle": "Daily Life, Family & Actions",
+      "description": "မိသားစုအကြောင်းပြောဆိုခြင်း၊ နေ့စဉ်လုပ်ဆောင်မှုများနှင့် နေရာဒေသများ",
+      "color": "from-sky-500 to-blue-600",
+      "badge": "🏡",
+      "lessons": [
+        {
+          "id": "lesson-2-1",
+          "unitId": "unit-2-dailylife",
+          "title": "မိသားစုဝင်များ (Family Members)",
+          "description": "Father, Mother, Brother, Sister ဝေါဟာရများ",
+          "xpReward": 30,
+          "questions": [
+            {
+              "id": "q21-1",
+              "type": "multiple_choice",
+              "prompt": "'Mother' ၏ မြန်မာဘာသာပြန်မှာ?",
+              "englishText": "Mother",
+              "audioText": "Mother",
+              "phonetic": "မာ-သာ (Mother)",
+              "options": [
+                { "id": "opt-1", "text": "အမေ / မိခင်", "isCorrect": true },
+                { "id": "opt-2", "text": "အဖေ / ဖခင်", "isCorrect": false },
+                { "id": "opt-3", "text": "အစ်ကို", "isCorrect": false },
+                { "id": "opt-4", "text": "ညီမ", "isCorrect": false }
+              ],
+              "explanation": "'Mother' = အမေ / မိခင်"
+            },
+            {
+              "id": "q21-2",
+              "type": "word_bank",
+              "prompt": "အင်္ဂလိပ်လို စီပါ: 'This is my father' (ဒါ ကျွန်တော့်အဖေပါ)",
+              "targetLanguage": "english",
+              "burmeseText": "ဒါ ကျွန်တော့်အဖေပါ",
+              "correctOrder": ["This", "is", "my", "father"],
+              "words": ["father", "This", "is", "mother", "my", "brother"],
+              "explanation": "'This is my father' = ဒါ ကျွန်တော့် အဖေ ဖြစ်ပါတယ်။"
+            },
+            {
+              "id": "q21-3",
+              "type": "audio_vocab",
+              "prompt": "အသံကိုနားထောင်ပြီး မှန်ကန်သောစကားလုံး ရွေးပါ",
+              "englishText": "Brother and sister",
+              "burmeseText": "မောင်နှမ / မောင်နှမများ",
+              "audioText": "Brother and sister",
+              "phonetic": "ဘရား-သာ-အင်ဒ်-ဆစ်စ်-တာ",
+              "options": [
+                { "id": "opt-1", "text": "အမေနှင့် အဖေ", "isCorrect": false },
+                { "id": "opt-2", "text": "မောင်နှင့် နှမ / အစ်ကိုနှင့် ညီမ", "isCorrect": true },
+                { "id": "opt-3", "text": "ဦးလေးနှင့် ဒေါ်လေး", "isCorrect": false },
+                { "id": "opt-4", "text": "သူငယ်ချင်းများ", "isCorrect": false }
+              ],
+              "explanation": "'Brother and sister' = မောင်နှမများ"
+            }
+          ]
+        },
+        {
+          "id": "lesson-2-2",
+          "unitId": "unit-2-dailylife",
+          "title": "နေ့စဉ်လုပ်ဆောင်ချက်များ (Daily Actions)",
+          "description": "Eat, Drink, Read, Sleep စသည့် ကြိယာများ",
+          "xpReward": 35,
+          "questions": [
+            {
+              "id": "q22-1",
+              "type": "multiple_choice",
+              "prompt": "'I drink water' ကို မြန်မာလို ဘာသာပြန်ပါ",
+              "englishText": "I drink water",
+              "audioText": "I drink water",
+              "phonetic": "အိုင်-ဒရင့်ခ်-ဝါး-တား",
+              "options": [
+                { "id": "opt-1", "text": "ကျွန်တော် ရေသောက်သည်", "isCorrect": true },
+                { "id": "opt-2", "text": "ကျွန်တော် ထမင်းစားသည်", "isCorrect": false },
+                { "id": "opt-3", "text": "ကျွန်တော် အိပ်ပျော်သည်", "isCorrect": false },
+                { "id": "opt-4", "text": "ကျွန်တော် စာဖတ်သည်", "isCorrect": false }
+              ],
+              "explanation": "'drink' = သောက်သည်, 'water' = ရေ"
+            },
+            {
+              "id": "q22-2",
+              "type": "word_bank",
+              "prompt": "အင်္ဂလိပ်လို စီပါ: 'I read a book' (ကျွန်တော် စာအုပ်ဖတ်သည်)",
+              "targetLanguage": "english",
+              "burmeseText": "ကျွန်တော် စာအုပ်ဖတ်သည်",
+              "correctOrder": ["I", "read", "a", "book"],
+              "words": ["book", "I", "write", "read", "a", "school"],
+              "explanation": "'I read a book' = ကျွန်တော် စာအုပ်တစ်အုပ် ဖတ်ပါတယ်။"
+            },
+            {
+              "id": "q22-3",
+              "type": "multiple_choice",
+              "prompt": "'Time to sleep' ၏ အဓိပ္ပာယ်မှာ?",
+              "englishText": "Time to sleep",
+              "audioText": "Time to sleep",
+              "phonetic": "တိုင်းမ်-တူ-စလိစ်ပ်",
+              "options": [
+                { "id": "opt-1", "text": "အိပ်ရာဝင်ချိန် ရောက်ပြီ", "isCorrect": true },
+                { "id": "opt-2", "text": "ကျောင်းသွားချိန် ရောက်ပြီ", "isCorrect": false },
+                { "id": "opt-3", "text": "ထမင်းစားချိန် ရောက်ပြီ", "isCorrect": false },
+                { "id": "opt-4", "text": "အလုပ်လုပ်ချိန် ရောက်ပြီ", "isCorrect": false }
+              ],
+              "explanation": "'sleep' = အိပ်စက်ခြင်း"
+            }
+          ]
+        },
+        {
+          "id": "lesson-2-3",
+          "unitId": "unit-2-dailylife",
+          "title": "နေရာဒေသနှင့် လမ်းညွှန် (Places & Directions)",
+          "description": "School, Market, Hospital, Home စကားလုံးများ",
+          "xpReward": 35,
+          "questions": [
+            {
+              "id": "q23-1",
+              "type": "word_bank",
+              "prompt": "အင်္ဂလိပ်လို စီပါ: 'I go to school' (ကျွန်တော် ကျောင်းသွားသည်)",
+              "targetLanguage": "english",
+              "burmeseText": "ကျွန်တော် ကျောင်းသွားသည်",
+              "correctOrder": ["I", "go", "to", "school"],
+              "words": ["school", "market", "go", "I", "to", "at"],
+              "explanation": "'go to school' = ကျောင်းသို့ သွားသည်။"
+            },
+            {
+              "id": "q23-2",
+              "type": "multiple_choice",
+              "prompt": "'Hospital' သည် မြန်မာလို အဘယ်နည်း?",
+              "englishText": "Hospital",
+              "audioText": "Hospital",
+              "phonetic": "ဟော့စ်-ပီ-တယ်လ်",
+              "options": [
+                { "id": "opt-1", "text": "ဆေးရုံ", "isCorrect": true },
+                { "id": "opt-2", "text": "စာသင်ကျောင်း", "isCorrect": false },
+                { "id": "opt-3", "text": "ဈေး", "isCorrect": false },
+                { "id": "opt-4", "text": "ဘူတာရုံ", "isCorrect": false }
+              ],
+              "explanation": "'Hospital' = ဆေးရုံ"
+            },
+            {
+              "id": "q23-3",
+              "type": "audio_vocab",
+              "prompt": "အသံကိုနားထောင်ပြီး မှန်ကန်သော အဓိပ္ပာယ်ရွေးပါ",
+              "englishText": "Turn left and turn right",
+              "burmeseText": "ဘယ်ကွေ့ပြီး ညာကွေ့ပါ",
+              "audioText": "Turn left and turn right",
+              "phonetic": "တန်း-လက်ဖ်တ်-အင်ဒ်-တန်း-ရိုက်တ်",
+              "options": [
+                { "id": "opt-1", "text": "ဘယ်ဘက်သို့ကွေ့ပြီး ညာဘက်သို့ကွေ့ပါ", "isCorrect": true },
+                { "id": "opt-2", "text": "တည့်တည့်သွားပါ", "isCorrect": false },
+                { "id": "opt-3", "text": "ရပ်တန့်ပါ", "isCorrect": false },
+                { "id": "opt-4", "text": "အနောက်သို့ပြန်လှည့်ပါ", "isCorrect": false }
+              ],
+              "explanation": "'left' = ဘယ်ဘက်, 'right' = ညာဘက်"
+            }
+          ]
+        },
+        {
+          "id": "lesson-2-4",
+          "unitId": "unit-2-dailylife",
+          "title": "Unit 2 အောင်လက်မှတ် စာမေးပွဲ (Checkpoint Quiz)",
+          "description": "အခန်း (၂) နေ့စဉ်သုံး ဝေါဟာရများ စစ်ဆေးခြင်း",
+          "xpReward": 50,
+          "isCheckpoint": true,
+          "questions": [
+            {
+              "id": "qc2-1",
+              "type": "word_bank",
+              "prompt": "အင်္ဂလိပ်လို စီပါ: 'My mother is at home'",
+              "targetLanguage": "english",
+              "burmeseText": "ကျွန်တော့်အမေ အိမ်မှာ ရှိသည်",
+              "correctOrder": ["My", "mother", "is", "at", "home"],
+              "words": ["home", "mother", "My", "is", "at", "school"],
+              "explanation": "'My mother is at home' = ကျွန်တော့်အမေ အိမ်မှာ ရှိပါတယ်။"
+            },
+            {
+              "id": "qc2-2",
+              "type": "multiple_choice",
+              "prompt": "'Where are you going?' ၏ အဓိပ္ပာယ်မှာ?",
+              "englishText": "Where are you going?",
+              "audioText": "Where are you going?",
+              "phonetic": "ဝဲယား-အာ-ယူ-ဂိုး-အင်း",
+              "options": [
+                { "id": "opt-1", "text": "မင်း ဘယ်သွားမလို့လဲ?", "isCorrect": true },
+                { "id": "opt-2", "text": "မင်း ဘာစားမလဲ?", "isCorrect": false },
+                { "id": "opt-3", "text": "မင်း ဘယ်မှာနေလဲ?", "isCorrect": false },
+                { "id": "opt-4", "text": "မင်း ဘယ်သူလဲ?", "isCorrect": false }
+              ],
+              "explanation": "'Where are you going?' = သင် ဘယ်ကို သွားနေတာလဲ။"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-3-foodmarket",
+      "number": 3,
+      "title": "အစားအသောက်နှင့် ဈေးဝယ်ခြင်း",
+      "englishTitle": "Burmese Cuisine, Food & Shopping",
+      "description": "အစားအစာများ၊ ဈေးနှုန်းမေးမြန်းခြင်းနှင့် အရောင်/အရေအတွက်များ",
+      "color": "from-amber-500 to-yellow-600",
+      "badge": "🍲",
+      "lessons": [
+        {
+          "id": "lesson-3-1",
+          "unitId": "unit-3-foodmarket",
+          "title": "အစားအသောက်များ (Food & Drinks)",
+          "description": "Rice, Tea, Noodles, Mohinga အသုံးအနှုန်းများ",
+          "xpReward": 35,
+          "questions": [
+            {
+              "id": "q31-1",
+              "type": "multiple_choice",
+              "prompt": "'Delicious food' ကို မြန်မာလို ဘာသာပြန်ပါ",
+              "englishText": "Delicious food",
+              "audioText": "Delicious food",
+              "phonetic": "ဒီ-လစ်ရှပ်စ်-ဖုဒ်",
+              "options": [
+                { "id": "opt-1", "text": "အရသာရှိသော အစားအစာ", "isCorrect": true },
+                { "id": "opt-2", "text": "အေးမြသော ရေ", "isCorrect": false },
+                { "id": "opt-3", "text": "ပူနွေးသော လက်ဖက်ရည်", "isCorrect": false },
+                { "id": "opt-4", "text": "အချိုရည်", "isCorrect": false }
+              ],
+              "explanation": "'Delicious' = အရသာရှိသော, 'Food' = အစားအစာ"
+            },
+            {
+              "id": "q31-2",
+              "type": "word_bank",
+              "prompt": "အင်္ဂလိပ်လို စီပါ: 'I love Mohinga' (ကျွန်တော် မုန့်ဟင်းခါး ကြိုက်သည်)",
+              "targetLanguage": "english",
+              "burmeseText": "ကျွန်တော် မုန့်ဟင်းခါး ကြိုက်သည်",
+              "correctOrder": ["I", "love", "Mohinga"],
+              "words": ["Mohinga", "hate", "I", "love", "tea"],
+              "explanation": "'I love Mohinga' = ကျွန်တော် မုန့်ဟင်းခါးကို အရမ်းကြိုက်ပါတယ်။"
+            },
+            {
+              "id": "q31-3",
+              "type": "audio_vocab",
+              "prompt": "အသံကိုနားထောင်ပြီး မှန်ကန်သော အင်္ဂလိပ်စာလုံး ရွေးပါ",
+              "englishText": "A cup of hot tea",
+              "burmeseText": "လက်ဖက်ရည်ပူပူ တစ်ခွက်",
+              "audioText": "A cup of hot tea",
+              "phonetic": "အ-ကပ်ပ်-အော့ဖ်-ဟော့တ်-တီး",
+              "options": [
+                { "id": "opt-1", "text": "A cup of hot tea", "isCorrect": true },
+                { "id": "opt-2", "text": "A glass of cold water", "isCorrect": false },
+                { "id": "opt-3", "text": "A bowl of soup", "isCorrect": false },
+                { "id": "opt-4", "text": "A plate of rice", "isCorrect": false }
+              ],
+              "explanation": "'hot tea' = လက်ဖက်ရည်ပူ"
+            }
+          ]
+        },
+        {
+          "id": "lesson-3-2",
+          "unitId": "unit-3-foodmarket",
+          "title": "ဈေးဝယ်စကားပြော (Market Shopping)",
+          "description": "How much is this, Expensive, Cheap မေးခွန်းများ",
+          "xpReward": 40,
+          "questions": [
+            {
+              "id": "q32-1",
+              "type": "multiple_choice",
+              "prompt": "'How much is this?' ၏ မြန်မာလို အဓိပ္ပာယ်မှာ?",
+              "englishText": "How much is this?",
+              "audioText": "How much is this?",
+              "phonetic": "ဟောင်-မတ်ခ်ျ-အစ်စ်-ဒစ်စ်",
+              "options": [
+                { "id": "opt-1", "text": "ဒါ ဘယ်လောက်လဲ?", "isCorrect": true },
+                { "id": "opt-2", "text": "ဒါ ဘယ်မှာလဲ?", "isCorrect": false },
+                { "id": "opt-3", "text": "ဒါ ဘာလဲ?", "isCorrect": false },
+                { "id": "opt-4", "text": "ဒါ ကောင်းလား?", "isCorrect": false }
+              ],
+              "explanation": "'How much is this?' ကို ဈေးနှုန်းမေးမြန်းရာတွင် အသုံးပြုပါသည်။"
+            },
+            {
+              "id": "q32-2",
+              "type": "word_bank",
+              "prompt": "အင်္ဂလိပ်လို စီပါ: 'Too expensive' (ဈေးအရမ်းကြီးသည်)",
+              "targetLanguage": "english",
+              "burmeseText": "ဈေး အရမ်း ကြီးတယ်",
+              "correctOrder": ["Too", "expensive"],
+              "words": ["expensive", "cheap", "Too", "very", "good"],
+              "explanation": "'Too expensive' = ဈေးနှုန်း အလွန်ကြီးမြင့်သည်။"
+            },
+            {
+              "id": "q32-3",
+              "type": "multiple_choice",
+              "prompt": "'Discount' ဟူသော စကားလုံး၏ အဓိပ္ပာယ်မှာ?",
+              "englishText": "Discount",
+              "audioText": "Discount",
+              "phonetic": "ဒစ်စ်-ကောင့်တ်",
+              "options": [
+                { "id": "opt-1", "text": "ဈေးလျှော့ပေးခြင်း", "isCorrect": true },
+                { "id": "opt-2", "text": "ဈေးပိုတောင်းခြင်း", "isCorrect": false },
+                { "id": "opt-3", "text": "အခမဲ့ပေးခြင်း", "isCorrect": false },
+                { "id": "opt-4", "text": "ပစ္စည်းလဲလှယ်ခြင်း", "isCorrect": false }
+              ],
+              "explanation": "'Discount' = ဈေးနှုန်း လျှော့ပေါ့ပေးခြင်း။"
+            }
+          ]
+        },
+        {
+          "id": "lesson-3-3",
+          "unitId": "unit-3-foodmarket",
+          "title": "အရောင်နှင့် အရွယ်အစား (Colors & Sizes)",
+          "description": "Red, Blue, Big, Small နှင့် ဂဏန်းသင်္ချာများ",
+          "xpReward": 40,
+          "questions": [
+            {
+              "id": "q33-1",
+              "type": "word_bank",
+              "prompt": "စီပါ: 'One big red apple' (အနီရောင် ပန်းသီးကြီး တစ်လုံး)",
+              "targetLanguage": "english",
+              "burmeseText": "အနီရောင် ပန်းသီးကြီး တစ်လုံး",
+              "correctOrder": ["One", "big", "red", "apple"],
+              "words": ["apple", "red", "One", "big", "small", "green"],
+              "explanation": "'One big red apple' = ကြီးမားသော အနီရောင်ပန်းသီး တစ်လုံး။"
+            },
+            {
+              "id": "q33-2",
+              "type": "audio_vocab",
+              "prompt": "အသံကိုနားထောင်ပြီး မှန်ကန်သော အဓိပ္ပာယ် ရွေးပါ",
+              "englishText": "Three small cups",
+              "burmeseText": "ခွက်သေးသေး သုံးခွက်",
+              "audioText": "Three small cups",
+              "phonetic": "သရီး-စမောလ်-ကပ်စ်",
+              "options": [
+                { "id": "opt-1", "text": "ခွက်သေးသေး ၃ ခွက်", "isCorrect": true },
+                { "id": "opt-2", "text": "ခွက်ကြီးကြီး ၃ ခွက်", "isCorrect": false },
+                { "id": "opt-3", "text": "ခွက်သေးသေး ၂ ခွက်", "isCorrect": false },
+                { "id": "opt-4", "text": "ပန်းကန် ၃ ချပ်", "isCorrect": false }
+              ],
+              "explanation": "'Three' = ၃, 'small' = သေးငယ်သော, 'cups' = ခွက်များ"
+            }
+          ]
+        },
+        {
+          "id": "lesson-3-4",
+          "unitId": "unit-3-foodmarket",
+          "title": "Unit 3 အောင်လက်မှတ် စာမေးပွဲ (Grand Master Quiz)",
+          "description": "အခန်း ၃ ခုလုံး၏ အမြင့်ဆုံး စိန်ခေါ်မှုနှင့် အောင်လက်မှတ်",
+          "xpReward": 75,
+          "isCheckpoint": true,
+          "questions": [
+            {
+              "id": "qc3-1",
+              "type": "word_bank",
+              "prompt": "အင်္ဂလိပ်လို စီပါ: 'I want to buy food' (ကျွန်တော် အစားအစာ ဝယ်ချင်ပါသည်)",
+              "targetLanguage": "english",
+              "burmeseText": "ကျွန်တော် အစားအစာ ဝယ်ချင်ပါသည်",
+              "correctOrder": ["I", "want", "to", "buy", "food"],
+              "words": ["buy", "food", "want", "to", "I", "eat"],
+              "explanation": "'I want to buy food' = ကျွန်တော် အစားအသောက် ဝယ်ယူလိုပါသည်။"
+            },
+            {
+              "id": "qc3-2",
+              "type": "multiple_choice",
+              "prompt": "'Can I get the bill please?' ၏ အဓိပ္ပာယ်မှာ?",
+              "englishText": "Can I get the bill please?",
+              "audioText": "Can I get the bill please?",
+              "phonetic": "ကင်-အိုင်-ဂတ်တ်-သ-ဘီးလ်-ပလိစ်စ်",
+              "options": [
+                { "id": "opt-1", "text": "ကျသင့်ငွေ ရှင်းပေးပါဦး (ဘေလ်ပေးပါ)", "isCorrect": true },
+                { "id": "opt-2", "text": "အစားအသောက် ထပ်မှာပါရစေ", "isCorrect": false },
+                { "id": "opt-3", "text": "မီနူးစာအုပ် ပေးပါဦး", "isCorrect": false },
+                { "id": "opt-4", "text": "ရေနွေးကြမ်း ပေးပါဦး", "isCorrect": false }
+              ],
+              "explanation": "'bill' = ကျသင့်ငွေရှင်းတမ်း"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

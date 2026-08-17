@@ -1,0 +1,25 @@
+# Node modules
+node_modules/
+*/node_modules/
+
+# Build artifacts
+dist/
+client/dist/
+build/
+
+# Local databases & logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+server/data/*.db
+server/data/*.db-wal
+server/data/*.db-shm
+
+# Environment & Editor
+.env
+.env.local
+.env.*.local
+.DS_Store
+.vscode/
+.idea/
